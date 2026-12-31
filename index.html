@@ -2,112 +2,45 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ricardo Angel Borquez Lizarraga, Mechatronics Engineering</title>
-<meta name="claude:search" content="Personal engineering portfolio of a mechatronics engineering student. It opens like an engineering drawing sheet with a title block and an annotated photo of a balsa aircraft tail, then lists RC aircraft, robotics and web projects, competition results, skills and contact details. Light drafting-paper look with ink linework and yellow highlights.">
 <meta name="description" content="Mechatronics engineering student at CETYS Universidad, Mexicali. Stability subsystem captain on the Fox Force SAE Aero Design team. Projects, awards, skills and contact.">
 <meta property="og:title" content="Ricardo Angel Borquez Lizarraga">
 <meta property="og:description" content="Mechatronics engineering student. RC aircraft, robotics and software projects.">
-<meta property="og:image" content="https://angelborquez.com/assets/img/empennage-2026.jpg">
+<meta property="og:image" content="https://angelborquez.com/assets/img/fox-force/empennage-2026.jpg">
 <meta property="og:url" content="https://angelborquez.com/">
 <meta name="theme-color" content="#F4F6F5">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FFD23F'/%3E%3Cpath d='M6 24 L16 6 L26 24 M10 18 H22' stroke='%231F2B37' stroke-width='3' fill='none'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/b612-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-/* Plan: the page reads like a drawing package. Sheet 1 (hero) gets the frame, title block and leader-line callouts; everything else stays quiet: ink rules, tables, white space. */
-@font-face{font-family:"Archivo";src:url(assets/fonts/archivo-var.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-@font-face{font-family:"B612";src:url(assets/fonts/b612-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"B612";src:url(assets/fonts/b612-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{color-scheme:light;--paper:#d5ece0;--sheet:#FFFFFF;--ink:#1F2B37;--graphite:#55606B;--rule:#BAC4CB;--mark:#FFD23F;--wide:"Archivo","Arial Black",sans-serif;--text:"B612","Segoe UI",system-ui,sans-serif;--max:1180px}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--wide);font-stretch:125%;line-height:1.05;margin:0;color:var(--ink)}
-h2{font-size:clamp(1.85rem,3.6vw,2.7rem);font-weight:740;letter-spacing:-.01em}
-h3{font-size:1.3rem;font-weight:680;font-stretch:112%}
-p{margin:0 0 1em;max-width:66ch}
-a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-a:hover{background:var(--mark)}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px;background:var(--mark)}
-img{display:block;max-width:100%;height:auto}
-.wrap{max-width:var(--max);margin-left:auto;margin-right:auto;padding-left:clamp(16px,4vw,40px);padding-right:clamp(16px,4vw,40px)}
-section{margin-top:clamp(64px,8vw,112px)}
-.lede{font-size:1.06rem;color:var(--graphite)}
-.cap{font-size:.8rem;color:var(--graphite)}
-figure{margin:0}
-figcaption{font-size:.8rem;color:var(--graphite);margin-top:8px;line-height:1.45}
-.skip{position:absolute;left:-999px;top:8px;background:var(--mark);padding:8px 12px;z-index:5}
-.skip:focus{left:8px}
-</style>
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
 <a class="skip" href="#projects">Skip to projects</a>
 
-<style>
-.top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding-top:22px;padding-bottom:22px}
-.top .me{font-family:var(--wide);font-stretch:125%;font-weight:760;font-size:1.05rem;text-decoration:none;margin-right:auto}
-.top nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:.95rem}
-.top nav a{text-decoration:none;padding:6px 0}
-.top nav a:hover{background:none;text-decoration:underline}
-.btn{display:inline-block;background:var(--mark);border:1.5px solid var(--ink);padding:9px 16px;font-weight:700;text-decoration:none;font-size:.95rem;line-height:1.2}
-.btn:hover{background:var(--ink);color:var(--mark)}
-</style>
 <header class="wrap top">
-  <a class="me" href="#top">Angel Borquez</a>
+  <a class="me" href="#home">Angel Borquez</a>
   <nav aria-label="Sections">
     <a href="#projects">Projects</a>
-    <a href="#awards">Awards</a>
     <a href="#skills">Skills</a>
+    <a href="#awards">Awards</a>
     <a href="#contact">Contact</a>
   </nav>
   <a class="btn" href="assets/Ricardo_Angel_Borquez_Lizarraga_CV.pdf">Download CV</a>
 </header>
 
-<style>
-.sheet{background:var(--sheet);border:1px solid var(--ink);padding:7px}
-.sheet-in{border:2.5px solid var(--ink);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
-.hero-text{padding:clamp(22px,4vw,48px);display:flex;flex-direction:column;justify-content:space-between;gap:28px}
-.hero-text h1{font-size:clamp(2.2rem,4.5vw,3.9rem);font-weight:800;letter-spacing:-.02em;line-height:.94}
-.hero-text h1 span{display:block}
-.hero-text p{font-size:1.08rem;margin:0}
-.shot{border-left:1px solid var(--ink);padding:clamp(14px,2.4vw,28px)}
-.anno{position:relative;aspect-ratio:896/672;background:#ddd}
-.anno img{width:100%;height:100%;object-fit:cover}
-.anno svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.call{position:absolute;background:var(--sheet);border:1.5px solid var(--ink);padding:5px 9px;font-size:clamp(.68rem,1.15vw,.82rem);line-height:1.3;max-width:34%}
-.c1{left:62%;top:5%}
-.c2{left:3%;top:80%;max-width:40%}
-.tb{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2.5px solid var(--ink);grid-column:1/-1}
-.tb div{padding:10px 14px 12px;border-left:1px solid var(--ink)}
-.tb div:first-child{border-left:0}
-.tb small{display:block;font-size:.74rem;color:var(--graphite);margin-bottom:2px}
-.tb b{font-size:.92rem;line-height:1.35;display:block}
-.tb .open{background:var(--mark)}
-@media (max-width:900px){
-  .sheet-in{grid-template-columns:1fr}
-  .hero-text h1{font-size:min(12.5vw,3.9rem)}
-  .shot{border-left:0;border-top:1px solid var(--ink)}
-  .tb{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .tb div{border-top:1px solid var(--ink)}
-  .tb div:nth-child(odd){border-left:0}
-  .tb div:nth-child(-n+2){border-top:0}
-  .tb .open{grid-column:1/-1;border-left:0}
-}
-</style>
-<main id="top">
-<div class="wrap">
+<main>
+<!-- ===================== HOME: who I am + key figures ===================== -->
+<div id="home" class="wrap">
   <div class="sheet">
     <div class="sheet-in">
       <div class="hero-text">
         <h1><span>Ricardo Angel</span><span>Borquez</span><span>Lizarraga</span></h1>
-        <p>Mechatronics engineering student at CETYS Universidad in Mexicali. I design and build RC aircraft with the Fox Force SAE Aero Design team, where I lead the stability subsystem, and I'm looking for an internship in aerospace or industrial design.</p>
+        <p>Mechatronics engineering student at CETYS Universidad in Mexicali. I design, analyze and build lightweight RC aircraft structures with the Fox Force SAE Aero Design team, where I lead the stability subsystem. I'm looking for an internship in aerospace or industrial design.</p>
       </div>
       <figure class="shot">
         <div class="anno">
-          <img src="assets/img/empennage-2026.jpg" width="896" height="672" alt="Uncovered balsa tail section of an RC aircraft: a ribbed vertical stabilizer rising from a ribbed horizontal stabilizer, mounted on a laser-cut truss tail boom, on a workshop floor.">
+          <img src="assets/img/fox-force/empennage-2026.jpg" width="896" height="672" alt="Uncovered balsa tail section of an RC aircraft: a ribbed vertical stabilizer rising from a ribbed horizontal stabilizer, mounted on a laser-cut truss tail boom, on a workshop floor.">
           <svg viewBox="0 0 896 672" aria-hidden="true">
             <g fill="none" stroke-linecap="round" stroke-linejoin="round">
               <polyline points="478,212 540,62 556,62" stroke="#fff" stroke-width="7"/>
@@ -123,6 +56,25 @@ figcaption{font-size:.8rem;color:var(--graphite);margin-top:8px;line-height:1.45
         </div>
         <figcaption>The 2026 Fox Force empennage before covering. I led its design as stability subsystem captain.</figcaption>
       </figure>
+
+      <div class="keys">
+        <a href="fox-force.html#empennage">
+          <strong>−80%</strong>
+          <span>Tail weight in 2026: all-balsa structure versus the 2025 aluminum tail</span>
+          <em>How we did it</em>
+        </a>
+        <a href="fox-force.html#leading">
+          <strong>4×</strong>
+          <span>Member retention on Fox Force at the end of my season as captain</span>
+          <em>Leading the subsystem</em>
+        </a>
+        <a href="#awards">
+          <strong>ICPC</strong>
+          <span>Qualified for the 2026 Mexico Finals with a CETYS team</span>
+          <em>All competitions</em>
+        </a>
+      </div>
+
       <div class="tb">
         <div><small>Discipline</small><b>Mechatronics Engineering, 3rd year</b></div>
         <div><small>School</small><b>CETYS Universidad, Mexicali, B.C.</b></div>
@@ -134,112 +86,78 @@ figcaption{font-size:.8rem;color:var(--graphite);margin-top:8px;line-height:1.45
   </div>
 </div>
 
-<style>
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid var(--ink);border-bottom:1px solid var(--rule);margin:26px 0 34px}
-.facts div{padding:10px 16px 12px 0}
-.facts div+div{padding-left:16px;border-left:1px solid var(--rule)}
-.facts small{display:block;font-size:.74rem;color:var(--graphite)}
-.facts b{font-size:.95rem;font-weight:700;line-height:1.4;display:block}
-.ff{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,56px);align-items:start}
-.ff ul{list-style:none;padding:0;margin:0 0 1.4em;max-width:66ch}
-.ff li{padding:14px 0;border-top:1px solid var(--rule)}
-.ff li:last-child{border-bottom:1px solid var(--rule)}
-.ff li b{display:block;font-family:var(--wide);font-stretch:112%;font-weight:680;font-size:1.05rem;margin-bottom:2px}
-.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.pics .big{grid-column:1/-1}
-.pics img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.pics .tall img{aspect-ratio:3/4}
-@media (max-width:860px){.ff{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.facts div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}}
-</style>
-<section id="projects" class="wrap">
-  <h2>Fox Force, SAE Aero Design</h2>
-  <div class="facts">
-    <div><small>Role</small><b>Stability subsystem captain in 2026, member in 2025</b></div>
-    <div><small>Competitions</small><b>Van Nuys, California, 2025<br>Fort Worth, Texas, 2026</b></div>
-    <div><small>Focus</small><b>Empennage design, weight distribution, stability analysis in XFLR5</b></div>
-  </div>
-  <div class="ff">
-    <div>
-      <p>SAE Aero Design asks student teams to design, build and fly a radio-controlled aircraft that carries payload. The stability subsystem owns the tail and the weight balance of the plane.</p>
-      <p>In 2025 I worked on the empennage design, weight distribution and stability analysis in XFLR5. In 2026 I led the subsystem. The team had been building heavy planes meant to survive crashes, and since stability comes down to where the weight sits, I pushed for a lighter tail:</p>
-      <ul>
-        <li><b>All-balsa empennage</b>A new assembly method kept the structure rigid: a sandwich spar of two 1/4″ and two 1/16″ balsa strips, load-tested on prototypes first. The tail weighed 80% less than the 2025 aluminum one, and in crashes it was the part that came out with the least damage.</li>
-        <li><b>Inverted airfoil</b>Our wings made so much lift that the horizontal stabilizer had to push down. A negative-lift tail had been tried before and that plane never flew. Ours did, and it let us cut tail area and weight.</li>
-        <li><b>Fishing-line CG check</b>We drilled small holes at the calculated center of gravity, ran a fishing line through them and lifted the plane to see whether, and which way, it tipped.</li>
-        <li><b>Keeping people on the team</b>By the end of the season, member retention was four times what it was the year before.</li>
-      </ul>
-      <p>For 2027 I'm leading the empennage design for the team's biplane.</p>
-    </div>
-    <div class="pics">
-      <figure class="big"><img src="assets/img/ff26-plane.jpg" width="896" height="597" loading="lazy" alt="Yellow and blue RC cargo plane with a laser-cut truss fuselage sitting on a dirt field, team members standing around it."><figcaption>The 2026 aircraft.</figcaption></figure>
-      <figure class="tall"><img src="assets/img/ff25-tail.jpg" width="480" height="640" loading="lazy" alt="Covered yellow and pink tail of the 2025 aircraft on a workshop table."><figcaption>The 2025 tail, built on an aluminum structure.</figcaption></figure>
-      <figure class="tall"><img src="assets/img/ff26-team.jpg" width="936" height="787" loading="lazy" alt="Seven Fox Force team members in team shirts standing behind a yellow RC plane."><figcaption>Part of the team with a 2026 plane.</figcaption></figure>
-    </div>
-  </div>
-</section>
+<!-- ===================== PROJECTS AND TEAMS ===================== -->
+<section id="projects" class="wrap projects">
+  <h2>Projects and teams</h2>
 
-<style>
-.row{display:grid;grid-template-columns:10rem minmax(0,1fr) minmax(0,17rem);gap:16px clamp(20px,3vw,40px);padding:26px 0;border-top:1px solid var(--rule);align-items:start}
-.row:first-of-type{border-top:1.5px solid var(--ink)}
-.more h2{margin-bottom:22px}
-.row .when{font-size:.85rem;color:var(--graphite);line-height:1.45}
-.row .when b{display:block;color:var(--ink);font-size:.95rem}
-.row h3{margin-bottom:8px}
-.row p{margin-bottom:.6em}
-.row .stack{font-size:.85rem;color:var(--graphite);margin:0}
-.row figure img{width:auto;max-height:220px}
-.row .wide{grid-column:span 2}
-@media (max-width:820px){.row{grid-template-columns:1fr}.row .wide{grid-column:auto}.row figure img{max-height:260px}}
-</style>
-<section class="wrap more" aria-labelledby="more-h">
-  <h2 id="more-h">Other projects</h2>
+  <article class="feature">
+    <div>
+      <p class="when">Stability subsystem captain, 2025 to present</p>
+      <h3>Fox Force, SAE Aero Design</h3>
+      <p>I lead the subsystem that designs the tail and balances the weight of our competition aircraft. In 2026 we replaced an aluminum tail with an all-balsa one that weighed 80% less, flew an inverted-airfoil stabilizer that an earlier team never got off the ground, and checked the center of gravity with a fishing line.</p>
+      <p>We competed in Van Nuys, California in 2025 and in Fort Worth, Texas in 2026.</p>
+      <p><a class="more-link" href="fox-force.html">Read the full Fox Force story</a></p>
+    </div>
+    <figure>
+      <img src="assets/img/fox-force/plane-2026.jpg" width="896" height="597" loading="lazy" alt="Yellow and blue RC cargo plane with a laser-cut truss fuselage sitting on a dirt field, team members standing around it.">
+      <figcaption>The 2026 aircraft.</figcaption>
+    </figure>
+  </article>
+
   <article class="row">
     <div class="when"><b>2026 to present</b>Founder and developer</div>
-    <div class="wide">
+    <div class="txt">
       <h3>myPixelit</h3>
-      <p>A shared 1,000 × 1,000 pixel canvas where anyone can buy pixels for $1 each, attach a link and a short message, and watch the canvas fill up in real time. I conceived, developed and launched it, and I run it, including live Stripe payments.</p>
-      <p class="stack">Node.js and Express, Socket.io, MongoDB, Stripe, Render. <a href="https://mypixelit.com">Visit mypixelit.com</a></p>
+      <p>A shared 1,000 × 1,000 pixel canvas inspired by the Million Dollar Homepage. Anyone can buy pixels, attach a link and a short message, and watch the canvas fill up in real time. I conceived, developed and launched it, and I run it, with live Stripe payments.</p>
+      <p class="stack">Node.js and Express, Socket.io, MongoDB, Stripe, Render.</p>
+      <p class="stack"><a class="more-link" href="mypixelit.html">Read more about myPixelit</a> &nbsp; <a href="https://mypixelit.com">Visit mypixelit.com</a></p>
     </div>
+    <figure><img src="assets/img/mypixelit/home.png" loading="lazy" alt="The myPixelit home page: a large pixel canvas with the purchase panel on the left."></figure>
   </article>
+
   <article class="row">
     <div class="when"><b>2023</b>Mechanical team member</div>
-    <div>
+    <div class="txt">
       <h3>INNOBOTICS 6694, FIRST Robotics Competition</h3>
       <p>I designed and manufactured the robot's chassis and arms. The team won the Imagery Award at the 2023 FRC Monterrey Regional.</p>
     </div>
-    <figure><img src="assets/img/frc-team.jpg" width="606" height="341" loading="lazy" alt="INNOBOTICS team members celebrating with a trophy and the Imagery Award plaque."></figure>
+    <figure><img src="assets/img/innobotics/team-award.jpg" width="606" height="341" loading="lazy" alt="INNOBOTICS team members celebrating with a trophy and the Imagery Award plaque."></figure>
   </article>
+
   <article class="row">
     <div class="when"><b>2023</b>Hardware and control</div>
-    <div>
+    <div class="txt">
       <h3>Autonomous mini sumo robot</h3>
       <p>I designed the hardware and programmed the control logic of an autonomous mini sumo robot for the Minisumo Autónomo Jr. category of the Instituto Tecnológico de Mexicali robotics tournament.</p>
     </div>
-    <figure><img src="assets/img/minisumo.jpg" width="291" height="388" loading="lazy" alt="Small boxy mini sumo robot with exposed wiring and a purple 3D-printed body."></figure>
+    <figure><img src="assets/img/minisumo/robot.jpg" width="291" height="388" loading="lazy" alt="Small boxy mini sumo robot with exposed wiring and a purple 3D-printed body."></figure>
   </article>
+
   <article class="row">
     <div class="when"><b>Course project</b>Mechanism design</div>
-    <div class="wide">
+    <div class="txt">
       <h3>Cam-driven automaton</h3>
       <p>A cam-driven automaton modeled in SolidWorks whose cams reproduce the frame-by-frame animation of a video game sprite.</p>
       <p class="stack">SolidWorks</p>
     </div>
+    <figure><img src="assets/img/automaton/cad.png" loading="lazy" alt="SolidWorks model of the cam-driven automaton."></figure>
   </article>
 </section>
 
-<style>
-.awards table{width:100%;border-collapse:collapse;margin-top:22px;font-size:.98rem}
-.awards th{text-align:left;font-weight:400;font-size:.78rem;color:var(--graphite);padding:8px 16px 8px 0;border-bottom:1.5px solid var(--ink)}
-.awards td{padding:14px 16px 14px 0;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.45}
-.awards td:first-child{font-family:var(--wide);font-stretch:112%;font-weight:700;width:5.5rem}
-.awards td:nth-child(2){font-weight:700;width:38%}
-@media (max-width:640px){
-  .awards thead{display:none}
-  .awards tr{display:grid;grid-template-columns:4rem minmax(0,1fr);padding:12px 0;border-bottom:1px solid var(--rule)}
-  .awards td{border:0;padding:0 0 4px;width:auto!important}
-  .awards td:first-child{grid-row:span 2}
-}
-</style>
+<!-- ===================== SKILLS ===================== -->
+<section id="skills" class="wrap skills">
+  <h2>Skills</h2>
+  <dl>
+    <div><dt>CAD and analysis</dt><dd>SolidWorks, CATIA V5, AutoCAD, FreeCAD, XFLR5, MATLAB/Simulink, MDSolids, Working Model 2D</dd><dd>Used in: stability analysis for Fox Force in XFLR5, the cam-driven automaton in SolidWorks, coursework in CATIA V5.</dd></div>
+    <div><dt>Manufacturing</dt><dd>CNC machining, lathe, laser cutting, 3D printing, band saw, drill press, reading technical drawings</dd></div>
+    <div><dt>Electronics and automation</dt><dd>Arduino, Multisim, FluidSIM, Do-more Designer for PLCs, oscilloscope, function generator, power supply, multimeter</dd></div>
+    <div><dt>Programming</dt><dd>Advanced C++, C#, JavaScript with Node.js and Express, HTML/CSS, MongoDB, Git, basic Python</dd><dd>Used in: myPixelit in JavaScript and MongoDB, ICPC and CONREPRO in C++.</dd></div>
+    <div><dt>Coursework</dt><dd>Mechanics of Materials, Dynamics of Mechanisms, Computer-Aided Manufacturing with CATIA V5, Electric Circuits, Electricity and Magnetism, Mathematical Modeling of Systems</dd></div>
+    <div><dt>Languages</dt><dd>Spanish, native. English, C1.</dd></div>
+  </dl>
+</section>
+
+<!-- ===================== AWARDS ===================== -->
 <section id="awards" class="wrap awards">
   <h2>Competitions and awards</h2>
   <table>
@@ -253,48 +171,22 @@ figcaption{font-size:.8rem;color:var(--graphite);margin-top:8px;line-height:1.45
   </table>
 </section>
 
-<style>
-.skills dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);margin:22px 0 0;border-top:1.5px solid var(--ink)}
-.skills dl div{padding:14px 0 16px;border-bottom:1px solid var(--rule)}
-.skills dt{font-family:var(--wide);font-stretch:112%;font-weight:680;font-size:1.02rem;margin-bottom:4px}
-.skills dd{margin:0;color:var(--ink);font-size:.95rem;line-height:1.55}
-@media (max-width:760px){.skills dl{grid-template-columns:1fr}}
-</style>
-<section id="skills" class="wrap skills">
-  <h2>Skills</h2>
-  <dl>
-    <div><dt>CAD and analysis</dt><dd>SolidWorks, CATIA V5, AutoCAD, FreeCAD, XFLR5, MATLAB/Simulink, MDSolids, Working Model 2D</dd></div>
-    <div><dt>Manufacturing</dt><dd>CNC machining, lathe, laser cutting, 3D printing, band saw, drill press, reading technical drawings</dd></div>
-    <div><dt>Electronics and automation</dt><dd>Arduino, Multisim, FluidSIM, Do-more Designer for PLCs, oscilloscope, function generator, power supply, multimeter</dd></div>
-    <div><dt>Programming</dt><dd>Advanced C++, C#, JavaScript with Node.js and Express, HTML/CSS, MongoDB, Git, basic Python</dd></div>
-    <div><dt>Coursework</dt><dd>Mechanics of Materials, Dynamics of Mechanisms, Computer-Aided Manufacturing with CATIA V5, Electric Circuits, Electricity and Magnetism, Mathematical Modeling of Systems</dd></div>
-    <div><dt>Languages</dt><dd>Spanish, native. English, C1.</dd></div>
-  </dl>
-</section>
-
-<style>
-.beyond-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:22px}
-@media (max-width:760px){.beyond-grid{grid-template-columns:1fr}}
-</style>
+<!-- ===================== OUTSIDE ENGINEERING ===================== -->
 <section class="wrap" aria-labelledby="beyond-h">
   <h2 id="beyond-h">Outside engineering</h2>
-  <div class="beyond-grid">
+  <div class="split">
     <div>
       <p>I act with the Aristófanes theater group and paint with the painting group at CETYS.</p>
       <p>A painting of mine about urban pollution was exhibited at ENAC 2024, the national art and culture meeting.</p>
     </div>
-    <figure><img src="assets/img/painting.jpg" width="474" height="330" loading="lazy" alt="Painting of a grey, smog-covered city street with a single small purple flower in the foreground."><figcaption>Painting on urban pollution, ENAC 2024.</figcaption></figure>
+    <div class="pics">
+      <figure><img src="assets/img/art/painting.jpg" width="474" height="330" loading="lazy" alt="Painting of a grey, smog-covered city street with a single small purple flower in the foreground."><figcaption>Painting on urban pollution, ENAC 2024.</figcaption></figure>
+      <figure><img src="assets/img/art/theater.jpg" loading="lazy" alt="On stage with the Aristófanes theater group."><figcaption>With the Aristófanes theater group.</figcaption></figure>
+    </div>
   </div>
 </section>
-</main>
 
-<style>
-.contact{margin-bottom:24px}
-.contact .sheet-in{display:block;padding:clamp(22px,4vw,48px)}
-.mail{display:inline-block;font-family:var(--wide);font-stretch:112%;font-weight:720;font-size:clamp(1.25rem,3.4vw,2.2rem);line-height:1.2;margin:18px 0 22px;overflow-wrap:anywhere}
-.links{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:22px;padding-bottom:36px;font-size:.8rem;color:var(--graphite)}
-</style>
+<!-- ===================== CONTACT ===================== -->
 <section id="contact" class="wrap contact">
   <div class="sheet">
     <div class="sheet-in">
@@ -308,9 +200,27 @@ figcaption{font-size:.8rem;color:var(--graphite);margin-top:8px;line-height:1.45
     </div>
   </div>
 </section>
+</main>
+
 <footer class="wrap foot">
   <span>Ricardo Angel Borquez Lizarraga</span>
   <span>Updated December 2026</span>
 </footer>
+
+<!-- ===================== MOBILE TAB BAR ===================== -->
+<nav class="tabbar" aria-label="Sections">
+  <a href="#home" data-sec="home" class="on">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg>Home</a>
+  <a href="#projects" data-sec="projects">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c.9 0 1.4 1 1.4 2.4V10l7.4 4.3v2l-7.4-2.2v4.2l2.2 1.7v1.6L12 20.8l-3.6.8V20l2.2-1.7v-4.2l-7.4 2.2v-2l7.4-4.3V5.2c0-1.4.5-2.4 1.4-2.4z"/></svg>Projects</a>
+  <a href="#skills" data-sec="skills">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>Skills</a>
+  <a href="#awards" data-sec="awards">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="15" r="5.5"/><path d="M8.6 10.7 6 3h4l2 5 2-5h4l-2.6 7.7"/><path d="m12 12.6.8 1.6 1.8.3-1.3 1.2.3 1.8-1.6-.9-1.6.9.3-1.8-1.3-1.2 1.8-.3z"/></svg>Awards</a>
+  <a href="#contact" data-sec="contact">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>Contact</a>
+</nav>
+
+<script src="assets/js/site.js"></script>
 </body>
 </html>
