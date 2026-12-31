@@ -11,9 +11,19 @@
     const box = el.closest('figure') || el;
     box.hidden = true;
   };
+  // an image with data-fallback tries that file before giving up (used by the header photo)
+  const failed = img => {
+    const alt = img.dataset.fallback;
+    if (alt && !img.src.endsWith(alt)) {
+      img.src = alt;
+      if (img.dataset.fallbackAlt) img.alt = img.dataset.fallbackAlt;
+      return;
+    }
+    hideMedia(img);
+  };
   for (const img of $$('img[src]')) {
-    if (img.complete && img.naturalWidth === 0) hideMedia(img);
-    else img.addEventListener('error', () => hideMedia(img));
+    if (img.complete && img.naturalWidth === 0) failed(img);
+    img.addEventListener('error', () => failed(img));
   }
   for (const video of $$('video')) {
     const source = $('source', video);
