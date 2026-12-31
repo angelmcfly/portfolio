@@ -138,16 +138,34 @@
     index = i;
     render();
   };
-  const open = award => {
-    photos = award._photos && award._photos.length ? award._photos
-      : $$('.src img', award).map(img => ({ src: img.dataset.src, cap: img.dataset.cap || '', alt: img.alt || '' }));
-    if (!photos.length) return;
-    index = 0;
-    lbTitle.textContent = award.dataset.gallery || '';
+  const show_ = (list, title, start = 0) => {
+    if (!list.length) return;
+    photos = list;
+    index = start;
+    lbTitle.textContent = title || '';
     render();
     if (typeof box.showModal === 'function') box.showModal();
     else box.setAttribute('open', '');
   };
+  const open = award => show_(
+    award._photos && award._photos.length ? award._photos
+      : $$('.src img', award).map(img => ({ src: img.dataset.src, cap: img.dataset.cap || '', alt: img.alt || '' })),
+    award.dataset.gallery);
+
+  // Project pages: clicking a photo opens all the photos of that project, starting with that one.
+  for (const project of $$('.project')) {
+    project.addEventListener('click', e => {
+      const img = e.target.closest('.pics img');
+      if (!img) return;
+      const imgs = $$('.pics figure:not([hidden]) img', project);
+      const list = imgs.map(i => ({
+        src: i.currentSrc || i.src,
+        alt: i.alt || '',
+        cap: (i.closest('figure').querySelector('figcaption') || {}).textContent || ''
+      }));
+      show_(list, project.dataset.title, Math.max(0, imgs.indexOf(img)));
+    });
+  }
   const close = () => (typeof box.close === 'function' ? box.close() : box.removeAttribute('open'));
 
   for (const award of $$('.award')) {
